@@ -66,7 +66,7 @@
 <rect x="868" y="204" width="268" height="156" fill="none" stroke="#10274d" stroke-width="0.8"/>
 <text x="880" y="224" font-family="'Courier New', Courier, ui-monospace, monospace" font-size="10" letter-spacing="2.4" fill="#10274d">HERBARIUM No. <tspan data-slot="accession" data-max="6">0064</tspan></text>
 <line x1="880" y1="233" x2="1124" y2="233" stroke="#10274d" stroke-width="0.5"/>
-<text x="880" y="262" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" fill="#10274d" data-slot="binomial" data-max="22">Sachinus stdlibensis</text>
+<text x="880" y="262" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" fill="#10274d" data-slot="binomial" data-max="22">Codex nocturna</text>
 <text x="880" y="281" font-family="'Courier New', Courier, ui-monospace, monospace" font-size="11" fill="#10274d">Fam. <tspan data-slot="family" data-max="26">Typescriptaceae</tspan></text>
 <text x="880" y="303" font-family="'Courier New', Courier, ui-monospace, monospace" font-size="11" fill="#10274d">Coll. <tspan data-slot="collector" data-max="24">S. Pangal</tspan></text>
 <text x="880" y="321" font-family="'Courier New', Courier, ui-monospace, monospace" font-size="11" fill="#10274d">Loc. <tspan data-slot="city" data-max="24">India</tspan></text>
