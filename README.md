@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./assets/cyanotype.svg" alt="Sachin Pangal" width="100%" />
+  <img src="./assets/plate.svg" alt="Sachin Pangal" width="100%" />
 </p>
